@@ -1,5 +1,7 @@
 # CodTech Internship – Social Media Feed Build
+**Internship ID:** CITS9670
 
+Social Media Feed
 A basic but functional MERN social feed.
 
 ## Features
@@ -51,11 +53,7 @@ Frontend: Vite on port 5173. Backend: Express on port 5000.
 * Add a comment.
 * Delete the post.
 
-## GitHub submission
-
-**Internship ID:** CITS9670
-
 ## Scope
 
-This is an internship-level demonstration. Authentication, image uploads, moderation, payment, and production security are not included. Likes are tracked using a browser-generated visitor ID, not user accounts. Never commit your `.env` file or database credentials.
+This is an internship-level demonstration. Authentication, image uploads, moderation, payment, and production security are not included. Likes are tracked using a browser-generated visitor ID, not user accounts. 
 
