@@ -53,8 +53,6 @@ Frontend: Vite on port 5173. Backend: Express on port 5000.
 
 ## GitHub submission
 
-Create a repository named `codtech-social-media-feed`, upload this folder's contents, and replace `\[YOUR INTERNSHIP ID]` with the ID CodTech assigned to you.
-
 **Internship ID:** CITS9670
 
 ## Scope
